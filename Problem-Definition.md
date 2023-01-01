@@ -31,5 +31,12 @@ The current pandemic situation demands a hands free sanitizer to protect ourselv
 # 1.1 Question and Answer
 |Sl No| Questions| Answers| Objective/Constriants/Functions|
 |----|----|----|----|
-
- 
+|1|Should sanitizer be alcohol based/ alcohol free?| Alcohol based| Objective|
+|2|What must be the shape of the machine?| Rectangle| Objective|
+|3|What should be the colour of machine?| White| Objective|
+|4|Sanitizer should be with odur or without odur?| with odur |Objective|
+|5|Should be the machine manual or automatic?| Automatic | Objective|
+|6|Is it portable?| Yes| objective|
+|7|Should there be a instruction board to use it?| Yes| Objective|
+|8|Is it easy to use?| Yes| Objective|
+|9|Where all can we use the sanitizer machine?| Hospital, Workplaces, public place |Objective|
