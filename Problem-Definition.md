@@ -21,3 +21,15 @@
 |19|Is it easy to refill or replace?| Yes|--|Yes|--|
 |20|Does it indicate when the sanitizer supply is low?|Yes|--|Yes|--|
 |21|Should the instructions be in instructions be in symbols or in writing | Symbols|--|--|--|
+
+## Problem Definition
+ Design an automatic, portable, easy to use, rectangular shaped, white colour machine, which dispenses alcohol hand sanitizer. That contains instruction manual which can be used in all public places. The Sanitizer is of 60-95%v/v of alcohol content and which can be stored upto 2 liter. The machine has dimension of 2*2*2cubic meter and has a time duration That uses battery as a energy resource and is easy to refill and replace
+
+## NEED STATEMENT
+The current pandemic situation demands a hands free sanitizer to protect ourselves against viruses.
+
+# 1.1 Question and Answer
+|Sl No| Questions| Answers| Objective/Constriants/Functions|
+|----|----|----|----|
+
+ 
