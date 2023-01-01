@@ -17,3 +17,9 @@ Animation of a simplified stepper motor turned on, attracting the nearest teeth 
 Frame 2: The top electromagnet (1) is turned off, and the right electromagnet (2) is energized, pulling the teeth into alignment with it. This results in a rotation of 3.6° in this example.
 Frame 3: The bottom electromagnet (3) is energized; another 3.6° rotation occurs.
 Frame 4: The left electromagnet (4) is energized, rotating again by 3.6°. When the top electromagnet (1) is again enabled, the rotor will have rotated by one tooth position; since there are 25 teeth, it will take 100 steps to make a full rotation in this example.
+An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.
+
+==3.Ultrasonic sensor
+An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  
+
+High-frequency sound waves reflect from boundaries to produce distinct echo patterns.
