@@ -40,3 +40,12 @@ The current pandemic situation demands a hands free sanitizer to protect ourselv
 |7|Should there be a instruction board to use it?| Yes| Objective|
 |8|Is it easy to use?| Yes| Objective|
 |9|Where all can we use the sanitizer machine?| Hospital, Workplaces, public place |Objective|
+
+## 1.2 Basic Survey and Recquirements
+|Sl No| SURVEY| REQUIREMENTS|
+|---|---|---|
+|1|Weight of the machine| It should be easy to transport, ## portable|
+|2|Cost| It must be cost efficient|
+|3|No of operations|
+
+##                     Problem Defintion version 1.1
