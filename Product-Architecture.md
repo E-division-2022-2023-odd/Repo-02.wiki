@@ -22,17 +22,17 @@
 | Concepts | Objectives | Score given|  Justification|
 |----|-----|----|----|
 | Concept 1|        |      |    |
-|      | Safety | ++   |     |
-|      | Ease of use |++    |    |
-|      | Portability|  ++  |    |
-|      | Cost |  +   |    |
-|      | Use of Standard Parts| +   |  |
+|      | Safety | ++   |   It is self operated |
+|      | Ease of use |++    | as it is sensor based it is easy to used   |
+|      | Portability|  ++  |  as it consumes less space it is portable  |
+|      | Cost |  +   |  it is cost efficient  |
+|      | Use of Standard Parts| +   | it requires |
 | Concept 2|    |     |    |
-|     | Safety |     |     |
-|     | Ease of use |    |    |
-|     | Portability|    |     |
-|     | Cost|    |    |
-|     | Use of Standard Parts |   |   |
+|     | Safety |  +   |     |
+|     | Ease of use |  ++  |    |
+|     | Portability|   ++ |     |
+|     | Cost|    |  +  |
+|     | Use of Standard Parts |  0 |   |
 |Concept 3|    |   |   |
 |       |Safety |     |    |
 |       | Ease to use|   |    |
