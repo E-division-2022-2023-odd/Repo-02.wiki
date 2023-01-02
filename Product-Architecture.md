@@ -26,13 +26,13 @@
 |      | Ease of use |++    | as it is sensor based it is easy to used   |
 |      | Portability|  ++  |  as it consumes less space it is portable  |
 |      | Cost |  +   |  it is cost efficient  |
-|      | Use of Standard Parts| +   | it requires |
+|      | Use of Standard Parts| +   | it requires average parts |
 | Concept 2|    |     |    |
-|     | Safety |  +   |     |
-|     | Ease of use |  ++  |    |
-|     | Portability|   ++ |     |
-|     | Cost|    |  +  |
-|     | Use of Standard Parts |  0 |   |
+|     | Safety |  +   | it is on an average     |
+|     | Ease of use |  ++  |as it is single step process   |
+|     | Portability|   ++ |  as it consumes less space it is portable   |
+|     | Cost| +   |   it is within the budget |
+|     | Use of Standard Parts |  0 | It requires no additional parts  |
 |Concept 3|    |   |   |
 |       |Safety |     |    |
 |       | Ease to use|   |    |
