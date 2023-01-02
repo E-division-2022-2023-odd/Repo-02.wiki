@@ -1,4 +1,4 @@
-# 3.1 Function
+## # 3.1 Function
 |Sr.No |Functions|
 |-----|---------|
 |1|Indication of sensing of hands|
@@ -6,3 +6,16 @@
 |3|Despensing of sanitizer|
 |4|Leakage prof|
 |5|Easy to use|
+
+## Function Tree
+# Morphological Chart
+|Sl No| Subfunctions |Means1 | Means2|Means3|Means4|
+|------|-----|-----|----|----|-----|
+|1|Sensor|Thermal sensor|IR SENSOR |Ultasonic sensor|   |
+|2|Dispensing|Plastic|Thread|Metal|  |
+|3|Power supply| Electricity| Solar| Battery|   |
+|4|Form|Gel | Form| Cream |Spray|
+|5|Position|Wall mounted |free standing |free standing |free standing|
+|6|Used in |Public| Hospital| School |Theaters| 
+|7|Motor used| Stepper| Servo| DC|DC|
+|8|Indication|Light|Sound|Display|Speaker|
