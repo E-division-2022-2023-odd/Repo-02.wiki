@@ -23,25 +23,25 @@
 |----|-----|----|----|
 | Concept 1|        |      |    |
 |      | Safety | ++   |     |
-|      | Is of use |++    |    |
+|      | Ease of use |++    |    |
 |      | Portability|  ++  |    |
 |      | Cost |  +   |    |
 |      | Use of Standard Parts| +   |  |
 | Concept 2|    |     |    |
 |     | Safety |     |     |
-|     | Is of use |    |    |
+|     | Ease of use |    |    |
 |     | Portability|    |     |
 |     | Cost|    |    |
 |     | Use of Standard Parts |   |   |
 |Concept 3|    |   |   |
 |       |Safety |     |    |
-|       | Easy to use|   |    |
+|       | Ease to use|   |    |
 |      |  Portability |    |   |
 |    | Cost    |     |    |
 |    | Use of Standard Parts |    |    |
 |Concept 4|    |    |   |
 |      | Safety   |
-|     | Is of use |    |   |
+|     | Ease of use |    |   |
 |    | Portability |     |    |
 |    | Cost |    |    |
 |    | Use of Standard Parts |    |    |
