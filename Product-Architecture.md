@@ -34,11 +34,11 @@
 |     | Cost| +   |   it is within the budget |
 |     | Use of Standard Parts |  0 | It requires no additional parts  |
 |Concept 3|    |   |   |
-|       |Safety |  0   |    |
-|       | Ease to use| +  |    |
-|      |  Portability |  0  |   |
-|    | Cost    |  ++   |    |
-|    | Use of Standard Parts |  0  |    |
+|       |Safety |  0   |  it is same as datum  |
+|       | Ease to use| +  |  It has no complex functions  |
+|      |  Portability |  0  | it is same as datum  |
+|    | Cost    |  ++   |  it requires more additional parts  |
+|    | Use of Standard Parts | 0  |  it is same as datum  |
 |Concept 4|    |    |   |
 |      | Safety   | 0  | datum|
 |     | Ease of use | 0   |  datum |
