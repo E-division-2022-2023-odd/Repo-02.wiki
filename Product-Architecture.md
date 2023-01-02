@@ -1,7 +1,7 @@
 # Weightage to Objectives
 |Sl no| Objectives| Weightage|
 |---|-----|-----|
-|1| Safety|| 6  |
+|1| Safety|6 |
 |2| Ease of Use| 9   |
 |3| Portability|  8 |
 |4| Cost|    5|
