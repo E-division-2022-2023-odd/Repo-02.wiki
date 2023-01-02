@@ -34,14 +34,14 @@
 |     | Cost| +   |   it is within the budget |
 |     | Use of Standard Parts |  0 | It requires no additional parts  |
 |Concept 3|    |   |   |
-|       |Safety |     |    |
-|       | Ease to use|   |    |
-|      |  Portability |    |   |
-|    | Cost    |     |    |
-|    | Use of Standard Parts |    |    |
+|       |Safety |  0   |    |
+|       | Ease to use| +  |    |
+|      |  Portability |  0  |   |
+|    | Cost    |  ++   |    |
+|    | Use of Standard Parts |  0  |    |
 |Concept 4|    |    |   |
-|      | Safety   |
-|     | Ease of use |    |   |
-|    | Portability |     |    |
-|    | Cost |    |    |
-|    | Use of Standard Parts |    |    |
+|      | Safety   | 0  | datum|
+|     | Ease of use | 0   |  datum |
+|    | Portability |  0   |  datum  |
+|    | Cost |  0  |   datum |
+|    | Use of Standard Parts |  0  |  datum  |
