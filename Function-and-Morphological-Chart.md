@@ -19,3 +19,14 @@
 |6|Used in |Public| Hospital| School |Theaters| 
 |7|Motor used| Stepper| Servo| DC|DC|
 |8|Indication|Light|Sound|Display|Speaker|
+
+
+# Selections of means for different concepts
+|Sl No| Subfunctions| Concept 1| Concept 2| Concept 3| Concept 4|
+|----|----|----|----|----|-----|
+|1|Sensor| Ultrasonic sensor| ultrasonic sensor| ultrasonic sensor| IR sensor|
+|2|Dispensing| Spring| Submerged | pumping| pumping|
+|3|Power supply| Battery   |Battery| Battery| Electricity|
+|4|Form|liquid| liquid| liquid | liquid|
+|5|Position|Wallmounted| free standing | free standing| free standing|
+|6|Motor used| Stepper| Servo| DC | DC|
