@@ -11,7 +11,7 @@
 # Morphological Chart
 |Sl No| Subfunctions |Means1 | Means2|Means3|Means4|
 |------|-----|-----|----|----|-----|
-|1|Sensor|Thermal sensor|IR SENSOR |Ultasonic sensor|   |
+|1|Sensor|Thermal sensor |IR SENSOR |Ultasonic sensor|   |
 |2|Dispensing|Plastic|Thread|Metal|  |
 |3|Power supply| Electricity| Solar| Battery|   |
 |4|Form|Gel | Form| Cream |Spray|
