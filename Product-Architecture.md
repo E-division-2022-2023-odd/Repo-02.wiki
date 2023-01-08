@@ -47,3 +47,6 @@
 |    | Use of Standard Parts |  0  |  datum  |
 
 ## selected design
+
+![IMG-20230102-WA0030](https://user-images.githubusercontent.com/120379331/211210250-36963ca3-3357-4249-978d-2fa1fc2f9425.jpg)
+
