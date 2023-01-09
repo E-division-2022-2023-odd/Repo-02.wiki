@@ -1,6 +1,6 @@
 |SI no| Name| Roll No| Branch|
 |----|----|----|----|
-|1|Vanshika Kavi|501|ME|
-|2|Jyoti kanagotagi|541|CV|
+|1|Atharva sansuddi|520|ME|
+|2|vanshika Kavi|501|ME|
 |3|Rohit kadam|511|ME|
-|4|Atharva Sansuddi|520|ME|
+|4|Jyoti  |520|cv|
