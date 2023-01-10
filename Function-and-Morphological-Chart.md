@@ -9,16 +9,9 @@
 
 ## Function Tree
 # Morphological Chart
-|Sl No| Subfunctions |Means1 | Means2|Means3|Means4|
-|------|-----|-----|----|----|-----|
-|1|Sensor|Thermal sensor |IR SENSOR |Ultasonic sensor|   |
-|2|Dispensing|Plastic|Thread|Metal|  |
-|3|Power supply| Electricity| Solar| Battery|   |
-|4|Form|Gel | Form| Cream |Spray|
-|5|Position|Wall mounted |free standing |free standing |free standing|
-|6|Used in |Public| Hospital| School |Theaters| 
-|7|Motor used| Stepper| Servo| DC|DC|
-|8|Indication|Light|Sound|Display|speaker|
+
+![Screenshot (1)](https://user-images.githubusercontent.com/120379331/211655260-c171c678-baa3-43f3-a36a-3304f325ee5a.png)
+
 
 
 # Selections of means for different concepts
