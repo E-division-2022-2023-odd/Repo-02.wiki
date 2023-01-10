@@ -18,7 +18,7 @@
 |5|Position|Wall mounted |free standing |free standing |free standing|
 |6|Used in |Public| Hospital| School |Theaters| 
 |7|Motor used| Stepper| Servo| DC|DC|
-|8|Indication|Light|Sound|Display|Speaker|
+|8|Indication|Light|Sound|Display|speaker|
 
 
 # Selections of means for different concepts
