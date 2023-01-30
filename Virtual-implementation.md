@@ -17,7 +17,11 @@
 
 # Circuit Diagram
 ## Arduino 
-![WhatsApp Image 2023-01-30 at 22 26 51](https://user-images.githubusercontent.com/120379331/215550984-cfe67b57-771c-43ff-8515-73c9410f4c1e.jpg)
+![WhatsApp Image 2023-01-30 at 22 26 51](https://user-images.githubusercontent.com/120379331/215550984-cfe67b57-771c-43ff-8515-73c9410f4c1e.jpg)Integra
 ## Arduino integrated with ultrasonic sensor
 ![WhatsApp Image 2023-01-30 at 22 30 17](https://user-images.githubusercontent.com/120379331/215551641-fbcdbea7-e39f-4391-9a8c-6383f00f0b4f.jpg)
 ## Arduino integrated with stepper motor and stepper driver
+![WhatsApp Image 2023-01-30 at 22 30 56](https://user-images.githubusercontent.com/120379331/215554319-8d63b9bc-6a73-414c-8aee-77fadf5c1549.jpg)
+## Integrated circuit diagram
+![WhatsApp Image 2023-01-30 at 22 31 44](https://user-images.githubusercontent.com/120379331/215554455-a816534c-f5ce-4468-8c62-825f752a2aaf.jpg)
+
