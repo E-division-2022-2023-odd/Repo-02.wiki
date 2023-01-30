@@ -1,1 +1,16 @@
-# 
+# 3D Model
+![WhatsApp Image 2023-01-30 at 21 00 33](https://user-images.githubusercontent.com/120379331/215545483-3fe9abac-76ba-4eb1-b797-be8df4091013.jpg)
+# Bill of materials
+|SL No | Part Name | Materials Made up off | description | Qty | Fabrication process if needed|
+|-----|------|-----|------|------|------|
+|01| Micro Controller| Arduino UNO | Digital pin 54, Analog pin 16| 1 | - |
+|02 | Stepper Motor | NEMA 17 Stepper Motor| 0.8 step angle| 1 | -|
+|03| Stepper driver | A 4988 Stepper Driver | - | 1 |- |
+|04| Ultra sonic sensor | -| Ultrasonic Sensor HCSR-04 12V| 1| -|
+|05| Adaptor | -| 12v| 1 | -|
+|06| Foam Sheet | Polywethane | -| 6| Cutting & Fixing |
+|07| Screws | Steal | Hard, Tough | -5| -|
+|08| Nuts | Steal | Hard| -5| -|
+|09| Rod | Aluminium |16mm| -2| Grip, Fitting|
+|10| Fevikwik | Adherrive | Colloidal | 1| Grip, Fitting|
+|11| Bottle| Plastic |-| 1| -|  
