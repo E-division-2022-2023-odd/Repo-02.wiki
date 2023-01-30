@@ -11,7 +11,7 @@
 |06| Foam Sheet | Polywethane | -| 6| Cutting & Fixing |
 |07| Screws | Steal | Hard, Tough | 5| -|
 |08| Nuts | Steal | Hard| 5| -|
-|09| Rod | Aluminium |16mm| 2| Grip, Fitting|
+|09| Rod | Aluminium |20cm| 2| Grip, Fitting|
 |10| Fevikwik | Adhrrive | Colloidal | 1| -|
 |11| Sanitizer Bottle| Plastic |-| 1| -|  
 
