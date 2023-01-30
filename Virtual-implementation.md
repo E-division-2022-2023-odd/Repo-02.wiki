@@ -6,7 +6,7 @@
 |01| Micro Controller| Arduino UNO | Digital pin 54, Analog pin 16| 1 | - |
 |02 | Stepper Motor | NEMA 17 Stepper Motor| 0.8 step angle| 1 | -|
 |03| Stepper driver | A 4988 Stepper Driver | - | 1 |- |
-|04| Ultra sonic sensor | -| Ultrasonic Sensor HCSR-04 12V| 1| -|
+|04| Ultra sonic sensor | -| Ultrasonic Sensor HCSR-04 | 1| -|
 |05| Adaptor | -| 12v| 1 | -|
 |06| Foam Sheet | Polywethane | -| 6| Cutting & Fixing |
 |07| Screws | Steal | Hard, Tough | 5| -|
