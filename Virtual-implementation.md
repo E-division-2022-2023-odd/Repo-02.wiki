@@ -12,10 +12,10 @@
 |07| Screws | Steal | Hard, Tough | -5| -|
 |08| Nuts | Steal | Hard| -5| -|
 |09| Rod | Aluminium |16mm| -2| Grip, Fitting|
-|10| Fevikwik | Adherrive | Colloidal | 1| Grip, Fitting|
-|11| Bottle| Plastic |-| 1| -|  
+|10| Fevikwik | Adherrive | Colloidal | 1| -|
+|11| Sanitizer Bottle| Plastic |-| 1| -|  
 
 # Circuit Diagram
 ## Arduino 
 ![WhatsApp Image 2023-01-30 at 22 26 51](https://user-images.githubusercontent.com/120379331/215550984-cfe67b57-771c-43ff-8515-73c9410f4c1e.jpg)
-## 
+## Arduino integrated with ultrasonic sensor
