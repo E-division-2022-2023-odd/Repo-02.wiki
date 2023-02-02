@@ -8,7 +8,7 @@
 |03| Stepper driver | A 4988 Stepper Driver | - | 1 |- |
 |04| Ultra sonic sensor | -| Ultrasonic Sensor HCSR-04 | 1| -|
 |05| Adaptor | -| 12v| 1 | -|
-|06| Foam Sheet | Polywethane | -| 6| Cutting & Fixing |
+|06| Foam Sheet | Polyethane | -| 6| Cutting & Fixing |
 |07| Screws | Steal | Hard, Tough | 5| -|
 |08| Nuts | Steal | Hard| 5| -|
 |09| Rod | Aluminium |20cm| 2| Grip, Fitting|
