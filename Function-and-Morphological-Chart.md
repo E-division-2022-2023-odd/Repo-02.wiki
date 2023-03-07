@@ -27,7 +27,8 @@
 
 # Concept Generation
 ## Concept 1
-![IMG-20230102-WA0030](https://user-images.githubusercontent.com/120379331/211209956-367959d6-f1c1-4980-adae-e764310fee6e.jpg)
+![WhatsApp Image 2023-03-07 at 16 46 38](https://user-images.githubusercontent.com/120379331/223407274-38d262da-056e-40a4-9aed-7a639bfb62df.jpg)
+
 
 ## Concept 2
 ![IMG-20230102-WA0031](https://user-images.githubusercontent.com/120379331/211209998-0bdd8afa-f33a-4e9e-a7bb-63b4a6ed04cb.jpg)
